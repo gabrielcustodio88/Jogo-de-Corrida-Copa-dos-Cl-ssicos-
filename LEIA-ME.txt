@@ -1,0 +1,12 @@
+SEU LUIZ — COPA DOS CLÁSSICOS V4.1
+
+COMO JOGAR NO ANDROID
+1. Baixe o arquivo HTML para o celular.
+2. Abra o app Arquivos / Downloads.
+3. Toque em Seu_Luiz_Copa_dos_Classicos_V4_1_Revisado.html.
+4. Escolha Chrome (ou outro navegador compatível).
+
+O jogo está em um único arquivo HTML e não depende de arquivos externos.
+
+IMPORTANTE
+Este pacote contém a versão V4.1 revisada, que foi a versão HTML disponível nos arquivos do projeto. Não é a V6/V6.1 nem inclui confirmação de integração dos últimos ajustes de áudio/clima.
